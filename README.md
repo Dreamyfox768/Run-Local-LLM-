@@ -1,4 +1,6 @@
 # Ollama LLM Download 
+<img width="960" height="1412" alt="image" src="https://github.com/user-attachments/assets/485bf996-c790-41d5-946b-f5e367692c77" />
+
 
 Learn how to download Ollama
 
